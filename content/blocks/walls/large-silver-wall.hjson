@@ -1,0 +1,12 @@
+type: Wall
+category: defense
+name: Large Silver Wall
+description: Protects structures from enemy projectiles.
+size: 2
+
+health: 1200
+
+research: silver-wall
+requirements: [
+	silver/24
+]

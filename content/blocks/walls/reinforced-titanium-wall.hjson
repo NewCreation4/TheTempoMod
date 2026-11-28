@@ -1,0 +1,15 @@
+type: Wall
+category: defense
+name: Reinforced Titanium Wall
+size: 1
+health: 500
+armor: 3
+description: Protects structures from enemy projectiles.
+
+buildCostMultiplier: 1
+researchCostMultiplier: 0.2
+research: dichrome
+requirements: [
+	titanium/6
+	beryllium/2
+]

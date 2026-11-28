@@ -1,0 +1,24 @@
+type: RepairTower
+category: units
+name: Unit Mender
+description: Repairs units within range. Requires power.
+size: 2
+range: 80
+
+circleColor: 84F491
+glowColor: 84F491
+
+healAmount: 4
+consumes: {
+	power: 1.25
+	liquid: ozone/0.0333333333
+}
+
+researchCostMultiplier: 0.2
+research: unit-fabricator
+requirements: [
+	beryllium/40
+	silicon/55
+	oxide/35
+	titanium/35
+]

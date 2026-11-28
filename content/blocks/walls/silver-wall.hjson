@@ -1,0 +1,12 @@
+type: Wall
+category: defense
+name: Silver Wall
+description: Protects structures from enemy projectiles.
+size: 1
+
+health: 300
+
+research: halt
+requirements: [
+	silver/6
+]

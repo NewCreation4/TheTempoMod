@@ -1,0 +1,14 @@
+type: OverflowDuct
+category: distribution
+name: Underflow Duct Gate
+description: Opposite of an overflow duct gate, Outputs items to the front if both left and right paths are blocked.
+
+invert: true
+speed: 4
+health: 95
+squareSprite: false
+
+research: overflow-duct-gate
+requirements: [
+	beryllium/5
+]

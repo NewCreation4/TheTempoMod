@@ -1,0 +1,169 @@
+type: ItemTurret
+category: turret
+name: Steam Test
+description: Lobs a steam bomb over long distances.
+size: 3
+health: 1450
+
+reload: 120
+inaccuracy: 0
+armor: 5
+range: 300
+targetAir: false
+liquidCapacity: 180
+shake: 4.5
+recoil: 3.5
+
+consumes: {
+	liquid: steam/1
+}
+
+maxAmmo: 15
+ammoPerShot: 1
+ammoTypes: {
+	titanium: {
+		type: ArtilleryBulletType
+		width: 17
+		height: 22
+		speed: 8
+		lifetime: 30
+		scaledSplashDamage: true
+		splashDamage: 150
+		splashDamageRadius: 48
+		shootEffect: shootTitan
+		smokeEffect: shootSmokeTitan
+		hitSound: explosionTitan
+		despawnShake: 10
+		despawnEffect: {
+			type: MultiEffect
+			effects: [
+				{
+					type: WaveEffect
+					lifetime: 20
+					sizeFrom: 1
+					sizeTo: 80
+					strokeFrom: 4
+					strokeTo: 0
+					interp: pow2Out
+					colorFrom: "FFFFFFFF"
+					colorTo: "FFFFFFAA"
+					lightScl: 0
+				}
+				{
+					type: ParticleEffect
+					lifetime: 60
+					particles: 14
+					colorFrom: FFFFFFFF
+					colorTo: FFFFFF00
+					cone: 330
+					length: 45
+					baseLength: 5
+					randLength: true
+					sizeFrom: 1
+					sizeTo: 12
+					sizeInterp: pow2Out
+					colorInterp: smooth
+					interp: circleOut
+					lightScl: 0
+				}
+				{
+					type: ParticleEffect
+					lifetime: 80
+					particles: 13
+					colorFrom: FFFFFFFF
+					colorTo: FFFFFF00
+					cone: 330
+					length: 55
+					baseLength: 5
+					randLength: true
+					sizeFrom: 1
+					sizeTo: 11
+					sizeInterp: pow2Out
+					colorInterp: smooth
+					interp: circleOut
+					lightScl: 0.5
+				}
+			]
+		}
+		fragBullet: {
+			type: ArtilleryBulletType
+			width: 14
+			height: 13
+			lifetime: 60
+			splashDamage: 3
+			splashDamageRadius: 12
+			spin: 5
+			speed: 3.2
+			drag: 0.02
+			despawnShake: 1
+			lifeScaleRandMax: 1.05
+			lifeScaleRandMin: 0.6
+			lightRadius: 0
+			trailEffect: {
+				type: ParticleEffect
+				lifetime: 50
+				particles: 1
+				length: 5
+				colorFrom: FFFFFFFF
+				colorTo: FFFFFF00
+				sizeFrom: 1
+				sizeTo: 4
+				sizeInterp: pow2Out
+				colorInterp: smooth
+				interp: circleOut
+				lightScl: 0
+			}
+			despawnEffect: {
+				type: MultiEffect
+				effects: [
+					{
+						type: WaveEffect
+						lifetime: 22
+						sizeFrom: 1
+						sizeTo: 14
+						strokeFrom: 4
+						strokeTo: 0
+						interp: pow2Out
+						colorFrom: "FFFFFFFF"
+						colorTo: "FFFFFFAA"
+						lightScl: 0
+					}
+					{
+						type: ParticleEffect
+						lifetime: 60
+						particles: 6
+						colorFrom: FFFFFFFF
+						colorTo: FFFFFF00
+						cone: 330
+						length: 10
+						baseLength: 5
+						randLength: true
+						sizeFrom: 1
+						sizeTo: 6
+						sizeInterp: pow2Out
+						colorInterp: smooth
+						interp: circleOut
+						lightScl: 0
+					}
+				]
+			}
+		}
+		fragBullets: 8
+		fragSpread: 30
+		fragVelocityMin: 0.6
+		fragVelocityMax: 1.05
+		buildingDamageMultiplier: 1.5
+		armorMultiplier: 1.5
+		ammoMultiplier: 1
+		lifeScaleRandMax: 1.08
+		lifeScaleRandMin: 0.92
+		drag: 0.02
+		lightRadius: 0
+	}
+}
+
+buildCostMultiplier: 4
+requirements: [
+	silver/200
+	titanium/180
+]

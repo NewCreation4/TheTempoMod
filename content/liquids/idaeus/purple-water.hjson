@@ -1,0 +1,9 @@
+name: Purple Water
+description: Used for the production of biomechanical units and to obtain sulphur via filtering.
+color: A07DE7
+
+heatCapacity: 0.4
+boilPoint: 0.6
+coolant: false
+viscosity: 0.6
+effect: wet

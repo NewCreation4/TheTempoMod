@@ -1,0 +1,18 @@
+type: DuctBridge
+category: distribution
+name: Duct Overpass
+description: Transports items over big obstacles.
+size: 1
+health: 95
+
+itemCapacity: 10
+speed: 4
+range: 8
+squareSprite: false
+configurable: true
+
+research: item-bridge
+requirements: [
+	beryllium/22
+	titanium/22
+]

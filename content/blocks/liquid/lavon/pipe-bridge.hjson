@@ -1,0 +1,25 @@
+// See scripts/blocks/pipe-bridge.js
+
+category: liquid
+name: Pipe Bridge
+description: Transports liquids over small obstacles.
+health: 130
+
+solid: true
+update: true
+
+noAcceptDisabled: true
+fadeIn: false
+moveArrows: false
+arrowSpacing: 6
+squareSprite: false
+floating: true
+hasPower: false
+liquidCapacity: 100
+range: 4
+
+research: liquid-pipe-router
+requirements: [
+	beryllium/10
+	titanium/10
+]

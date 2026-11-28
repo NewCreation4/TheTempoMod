@@ -1,0 +1,57 @@
+type: GenericCrafter
+category: crafting
+name: Advanced Titanium Smelter
+description: "Reduces more brookite into titanium using magnesium, with the help of argon gas. Requires hydrogen, ozone, and power."
+details: "Is way more efficient compared to its predecessor."
+size: 3
+health: 1270
+
+itemCapacity: 20
+liquidCapacity: 60
+consumes: {
+	power: 0.25
+	liquids: [
+		hydrogen/0.1
+		ozone/0.0333333333
+		argon/0.0333333333
+	]
+	items: [
+		brookite/6
+		magnesium/6
+	]
+}
+craftTime: 60
+outputItem: titanium/6
+
+ambientSound: loopElectricHum
+craftEffect: none
+drawer: {
+	type: DrawMulti
+	drawers: [
+		{
+			type: DrawRegion
+			suffix: -bottom
+		}
+		{
+			type: DrawDefault
+		}
+	]
+}
+
+researchCostMultiplier: 0.25
+research: {
+	parent: silicon-refinery
+	objectives: [
+		{
+			type: SectorComplete
+			preset: neo-outpost
+		}
+	]
+}
+
+requirements: [
+	beryllium/120
+	oxide/100
+	silicon/120
+	chromium/40
+]

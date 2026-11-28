@@ -1,0 +1,68 @@
+type: GenericCrafter
+category: crafting
+name: Fluorite Electrolyzer
+description: "Melts fluorite and then electrolyzes it to make fluorine gas."
+size: 3
+health: 890
+
+itemCapacity: 20
+liquidCapacity: 120
+consumes: {
+	power: 1
+	liquids: [
+		hydrogen/0.1
+		ozone/0.0333333333
+	]
+	items: [
+		fluorite/5
+	]
+}
+craftTime: 120
+outputLiquid: fluorine/0.2
+ignoreLiquidFullness: false
+
+ambientSound: loopElectricHum
+craftEffect: none
+drawer: {
+	type: DrawMulti
+	drawers: [
+		{
+			type: DrawRegion
+			suffix: -bottom
+		}
+		{
+			type: DrawLiquidTile
+			drawLiquid: fluorine
+		}
+		{
+			type: DrawGlowRegion
+			suffix: -glow
+			glowScale: 5
+			color: AAFFFF
+			alpha: 0.7
+		}
+		{
+			type: DrawParticles
+			color: "E2EB71"
+			alpha: 0.5
+			particleSize: 2.7
+			particles: 7
+			particleRad: 9
+			particleLife: 160
+			reverse: true
+			particleSizeInterp: one
+		}
+		{
+			type: DrawDefault
+		}
+	]
+}
+
+researchCostMultiplier: 0.25
+research: efficient-oxidation-chamber
+requirements: [
+	beryllium/110
+	titanium/80
+	silicon/90
+	oxide/100
+]

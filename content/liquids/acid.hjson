@@ -1,0 +1,7 @@
+name: Acid
+description: Used as corrosive ammunition and in the chemical synthesis of other materials.
+heatCapacity: 0
+color: C0C995
+effect: corroding
+capPuddles: false
+coolant: false

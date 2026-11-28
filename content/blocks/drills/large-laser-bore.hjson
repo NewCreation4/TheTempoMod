@@ -1,0 +1,24 @@
+// See scripts/blocks/large-laser-bore.js
+
+category: production
+name: Large Laser Bore
+description: Extracts harder ores in walls. Can be boosted with fluorine gas.
+size: 3
+solid: true
+update: true
+
+health: 1255
+drillTime: 80
+tier: 4
+range: 5
+itemCapacity: 20
+
+optionalBoostIntensity: 2.5
+
+research: laser-bore
+requirements: [
+	beryllium/110
+	silicon/100
+	titanium/100
+	oxide/40
+]

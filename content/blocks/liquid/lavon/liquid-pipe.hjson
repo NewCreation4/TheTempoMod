@@ -1,0 +1,16 @@
+type: Conduit
+name: Liquid Pipe
+description: Transports liquids forward.
+category: liquid
+health: 95
+
+liquidCapacity: 50
+leaks: true
+junctionReplacement: liquid-pipe-junction
+bridgeReplacement: pipe-bridge
+underBullets: true
+
+research: basic-duct
+requirements: [
+	beryllium/2
+]

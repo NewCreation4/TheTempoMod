@@ -1,0 +1,31 @@
+// See scripts/blocks/combustion-chamber.js
+
+category: power
+name: Combustion Chamber
+description: "Generates power by burning flammable materials with oxidizers."
+health: 380
+size: 2
+
+solid: true
+update: true
+hasItems: true
+hasPower: true
+hasLiquids: true
+
+powerProduction: 2
+itemDuration: 60
+itemCapacity: 10
+consumes: {
+	itemFlammable: {
+		minFlammability: 0.2
+	}
+}
+
+generateEffect: generatespark
+ambientSound: loopCombustion
+
+research: kinetic-extractor
+requirements: [
+	beryllium/45
+	oxide/50
+]

@@ -1,0 +1,50 @@
+type: GenericCrafter
+category: crafting
+name: Water Filter
+description: "Filters purple water to obtain clean water, and sulphur as a byproduct."
+size: 2
+health: 160
+
+itemCapacity: 10
+liquidCapacity: 60
+consumes: {
+	liquid: purple-water/0.6
+}
+craftTime: 133.3333333333
+outputLiquid: water/0.5
+outputItem: sulphur/1
+ignoreLiquidFullness: true
+
+ambientSound: none
+craftEffect: none
+drawer: {
+	type: DrawMulti
+	drawers: [
+		{
+			type: DrawRegion
+			suffix: -bottom
+		}
+		{
+			type: DrawLiquidTile
+			drawLiquid: purple-water
+		}
+		{
+			type: DrawBubbles
+			color: "A07DFF"
+			sides: 10
+			recurrence: 2
+			spread: 5
+			radius: 1.5
+			amount: 10
+		}
+		{
+			type: DrawDefault
+		}
+	]
+}
+
+research: tidal-pump
+requirements: [
+	silver/30
+	coal/15
+]

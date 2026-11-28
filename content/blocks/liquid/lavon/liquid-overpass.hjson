@@ -1,0 +1,15 @@
+type: DirectionLiquidBridge
+category: liquid
+name: Pipe Overpass
+description: Transports liquids over large obstacles.
+health: 130
+
+squareSprite: false
+liquidCapacity: 175
+range: 8
+
+research: pipe-bridge
+requirements: [
+	beryllium/22
+	titanium/22
+]

@@ -1,0 +1,17 @@
+type: Duct
+category: distribution
+name: Duct
+description: Transports items around at moderate speeds.
+
+itemCapacity: 1
+speed: 4
+health: 95
+
+junctionReplacement: basic-duct-junction
+bridgeReplacement: item-bridge
+
+alwaysUnlocked: true
+research: exponentiation
+requirements: [
+	beryllium/2
+]

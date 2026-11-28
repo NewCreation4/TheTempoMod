@@ -1,0 +1,13 @@
+type: LiquidRouter
+category: liquid
+name: Liquid Vat
+description: Stores liquids and outputs them to all sides.
+size: 2
+
+health: 440
+liquidCapacity: 850
+research: liquid-pipe-router
+requirements: [
+	beryllium/8
+	titanium/30
+]
