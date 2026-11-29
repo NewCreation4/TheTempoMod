@@ -1,7 +1,7 @@
 type: ItemTurret
 category: turret
-name: Mass
-description: Lobs a steam bomb over long distances, lifting some debris into the air.
+name: "Mass"
+description: "Lobs a steam bomb over long distances, lifting some debris into the air."
 size: 3
 health: 1450
 
@@ -15,7 +15,7 @@ shake: 4.5
 recoil: 3.5
 
 consumes: {
-	liquid: steam/1
+	liquid: steam/0.5
 }
 
 maxAmmo: 15
@@ -25,8 +25,8 @@ ammoTypes: {
 		type: ArtilleryBulletType
 		width: 17
 		height: 22
-		speed: 8
-		lifetime: 30
+		speed: 9
+		lifetime: 35
 		scaledSplashDamage: true
 		splashDamage: 150
 		splashDamageRadius: 48
@@ -131,7 +131,7 @@ ammoTypes: {
 					{
 						type: ParticleEffect
 						lifetime: 60
-						particles: 6
+						particles: 5
 						colorFrom: "FFFFFFFF"
 						colorTo: "FFFFFF00"
 						cone: 330
@@ -162,7 +162,8 @@ ammoTypes: {
 	}
 }
 
-buildCostMultiplier: 4
+buildCostMultiplier: 3
+researchCostMultiplier: 0.1
 requirements: [
 	silver/200
 	titanium/180

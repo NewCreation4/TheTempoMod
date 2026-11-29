@@ -114,7 +114,7 @@ drawer: {
 }
 
 buildCostMultiplier: 3
-researchCostMultiplier: 0.1
+researchCostMultiplier: 0.01
 research: polity
 requirements: [
 	silver/370

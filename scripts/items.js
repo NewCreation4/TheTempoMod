@@ -6,7 +6,8 @@ const chromium = Item("chromium"),
 	sulphur = Item("sulphur"),
 	uranium = Item("uranium"),
 	silver = Item("silver"),
-	brucite = Item("brucite")
+	brucite = Item("brucite"),
+	brookite = Item("brookite")
 
 module.exports = {
 	chromium: chromium,
@@ -17,5 +18,6 @@ module.exports = {
 	sulphur: sulphur,
 	uranium: uranium,
 	silver: silver,
-	brucite: brucite
+	brucite: brucite,
+	brookite: brookite
 }

@@ -1,7 +1,7 @@
 type: GenericCrafter
 category: crafting
-name: Brucite Reducer
-description: "Produces pure magnesium from brucite with beryllium, produces oxide and water as a byproduct. Requires power, hydrogen, and ozone."
+name: "Brucite Reducer"
+description: "Produces pure magnesium from brucite using beryllium, produces oxide and water as byproducts. Requires power, hydrogen, and ozone."
 size: 3
 health: 800
 
@@ -24,7 +24,7 @@ outputItems: [
 	oxide/2
 	magnesium/3
 ]
-outputLiquid: water/0.1666666666
+outputLiquid: water/0.25
 ignoreLiquidFullness: true
 
 ambientSound: loopSmelter
@@ -62,7 +62,7 @@ drawer: {
 }
 
 research: efficient-oxidation-chamber
-researchCostMultiplier: 0.05
+researchCostMultiplier: 0.25
 requirements: [
 	beryllium/85
 	titanium/85

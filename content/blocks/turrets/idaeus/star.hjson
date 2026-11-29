@@ -57,6 +57,7 @@ ammoTypes: {
 }
 
 buildCostMultiplier: 3
+researchCostMultiplier: 0.1
 research: halt
 requirements: [
 	silver/175
