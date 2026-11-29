@@ -22,35 +22,84 @@ coolantMultiplier: 1.5
 ammoTypes: {
 	beryllium: {
 		type: BasicBulletType
-		width: 5
-		height: 8
+		frontColor: "92DD7E"
+		backColor: "3A8F64"
+		trailColor: "3A8F64"
+		width: 6
+		height: 10
 		speed: 8
 		lifetime: 23
 		damage: 10
 		buildingDamageMultiplier: 0.5
 		ammoMultiplier: 5
-		trailWidth: 1.4
+		trailWidth: 1.45
 		trailLength: 5
-		trailColor: f9c27aff
+		hitEffect: {
+			type: ParticleEffect
+			lifetime: 14
+			line: true
+			lenFrom: 5
+			strokeFrom: 2
+			colorFrom: "92DD7E"
+			colorTo: "3a8f64"
+			lightScl: 1
+		}
+		despawnEffect: {
+			type: ParticleEffect
+			lifetime: 14
+			line: true
+			lenFrom: 5
+			strokeFrom: 2
+			colorFrom: "92DD7E"
+			colorTo: "3a8f64"
+			lightScl: 1
+		}
+		lightRadius: 0
 	}
 	titanium: {
 		type: BasicBulletType
-		width: 5
-		height: 7
+		frontColor: "8AA3F4"
+		backColor: "6974C4"
+		trailColor: "6974C4"
+		width: 6
+		height: 10
 		speed: 8
 		lifetime: 23
 		damage: 12
 		buildingDamageMultiplier: 0.5
 		ammoMultiplier: 5
 		armorMultiplier: 0.95
-		trailWidth: 1.4
+		trailWidth: 1.45
 		trailLength: 5
-		trailColor: f9c27aff
+		hitEffect: {
+			type: ParticleEffect
+			lifetime: 14
+			line: true
+			lenFrom: 5
+			strokeFrom: 2
+			colorFrom: "8aa3f4"
+			colorTo: "6974c4"
+			lightScl: 1
+		}
+		despawnEffect: {
+			type: ParticleEffect
+			lifetime: 14
+			line: true
+			lenFrom: 5
+			strokeFrom: 2
+			colorFrom: "8aa3fa"
+			colorTo: "6974c4"
+			lightScl: 1
+		}
+		lightRadius: 0
 	}
 	chromium: {
 		type: BasicBulletType
-		width: 5
-		height: 8
+		frontColor: "F4F4F4"
+		backColor: "C7C1D4"
+		trailColor: "C7C1D4"
+		width: 6
+		height: 10
 		speed: 8
 		lifetime: 23
 		damage: 14
@@ -59,12 +108,16 @@ ammoTypes: {
 		ammoMultiplier: 5
 		trailWidth: 1.4
 		trailLength: 5
-		trailColor: f9c27aff
+		hitEffect: hitBulletColor
+		despawnEffect: hitBulletColor
 	}
 	silicon: {
 		type: BasicBulletType
-		width: 5
-		height: 8
+		frontColor: "999ba0"
+		backColor: "707594"
+		trailColor: "707594"
+		width: 6
+		height: 10
 		speed: 8
 		lifetime: 27
 		damage: 12
@@ -75,13 +128,33 @@ ammoTypes: {
 		ammoMultiplier: 5
 		trailWidth: 1.4
 		trailLength: 5
-		trailColor: f9c27aff
+		hitEffect: {
+			type: ParticleEffect
+			lifetime: 14
+			line: true
+			lenFrom: 5
+			strokeFrom: 2
+			colorFrom: "999ba0"
+			colorTo: "707594"
+			lightScl: 1
+		}
+		despawnEffect: {
+			type: ParticleEffect
+			lifetime: 14
+			line: true
+			lenFrom: 5
+			strokeFrom: 2
+			colorFrom: "999ba0"
+			colorTo: "707594"
+			lightScl: 1
+		}
+		lightRadius: 0
 	}
 }
 
 research: exponentiation
 researchCostMultiplier: 0.05
 requirements: [
-	beryllium/55
+	beryllium/50
 	silicon/40
 ]

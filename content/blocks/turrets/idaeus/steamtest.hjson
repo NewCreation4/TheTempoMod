@@ -1,7 +1,7 @@
 type: ItemTurret
 category: turret
 name: Steam Test
-description: Lobs a steam bomb over long distances.
+description: Lobs a steam bomb over long distances, lifting some debris into the air.
 size: 3
 health: 1450
 
@@ -81,7 +81,7 @@ ammoTypes: {
 					sizeInterp: pow2Out
 					colorInterp: smooth
 					interp: circleOut
-					lightScl: 0.5
+					lightScl: 0
 				}
 			]
 		}
@@ -90,10 +90,10 @@ ammoTypes: {
 			width: 14
 			height: 13
 			lifetime: 60
-			splashDamage: 3
-			splashDamageRadius: 12
+			splashDamage: 5
+			splashDamageRadius: 16
 			spin: 5
-			speed: 3.2
+			speed: 3.5
 			drag: 0.02
 			despawnShake: 1
 			lifeScaleRandMax: 1.05
@@ -150,7 +150,7 @@ ammoTypes: {
 		}
 		fragBullets: 8
 		fragSpread: 30
-		fragVelocityMin: 0.6
+		fragVelocityMin: 0.55
 		fragVelocityMax: 1.05
 		buildingDamageMultiplier: 1.5
 		armorMultiplier: 1.5

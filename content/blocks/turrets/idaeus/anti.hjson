@@ -1,9 +1,9 @@
 type: ItemTurret
 category: turret
 name: Anti
-description: Fires enormous armor-piercing rounds at ground targets.
+description: Fires enormous armor-piercing rounds at ground targets that subsequently cause spalling upon hitting.
 size: 3
-health: 1450
+health: 1440
 
 reload: 150
 inaccuracy: 0

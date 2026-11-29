@@ -32,7 +32,10 @@ ammoPerShot: 5
 ammoTypes: {
 	graphite: {
 		type: FlakBulletType
-		width: 8
+		frontColor: "dae1ee"
+		backColor: "7d89d8"
+		trailColor: "7d89d8"
+		width: 7
 		height: 20
 		speed: 8
 		lifetime: 28
@@ -45,11 +48,11 @@ ammoTypes: {
 		collidesAir: true
 		collidesGround: false
 
-		trailWidth: 1.65
+		trailWidth: 2
 		trailLength: 5
-		trailColor: f9c27aff
 		despawnShake: 1.5
 		hitShake: 1.5
+		lightRadius: 0
 	}
 }
 

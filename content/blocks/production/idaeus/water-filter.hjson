@@ -26,16 +26,16 @@ drawer: {
 		}
 		{
 			type: DrawLiquidTile
-			drawLiquid: purple-water
+			drawLiquid: water
 		}
 		{
 			type: DrawBubbles
-			color: "A07DFF"
+			color: "7693e3" //"A07DFF"
 			sides: 10
 			recurrence: 2
 			spread: 5
 			radius: 1.5
-			amount: 10
+			amount: 7
 		}
 		{
 			type: DrawDefault
