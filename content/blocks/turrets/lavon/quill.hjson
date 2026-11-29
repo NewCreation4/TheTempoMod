@@ -1,7 +1,7 @@
 type: ItemTurret
 category: turret
-name: Quill
-description: Fires bursts of homing, piercing and corrosive projectiles.
+name: "Quill"
+description: "Fires bursts of homing, piercing and corrosive projectiles."
 size: 3
 
 reload: 90
@@ -37,9 +37,10 @@ ammoTypes: {
 	fluorite: {
 		type: BasicBulletType
 		width: 9
-		height: 11
-		frontColor: DAB560
-		backColor: DAB560
+		height: 13
+		frontColor: "DAB560"
+		backColor: "DAB560"
+		trailColor: "DAB560"
 		speed: 5
 		lifetime: 48
 		damage: 18
@@ -55,8 +56,6 @@ ammoTypes: {
 		trailWidth: 1.6
 		trailLength: 7
 		trailInterval: 7
-		hitColor: DAB560
-		trailColor: DAB560
 		trailEffect: disperseTrail
 		trailRotation: true
 	}

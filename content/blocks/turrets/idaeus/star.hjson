@@ -1,7 +1,7 @@
 type: ItemTurret
 category: turret
-name: Star
-description: Fires bursts of flak at aerial targets. Requires steam to function.
+name: "Star"
+description: "Fires bursts of flak at aerial targets. Requires steam to function."
 size: 3
 health: 1360
 

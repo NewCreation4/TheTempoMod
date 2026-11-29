@@ -1,7 +1,7 @@
 type: ItemTurret
 category: turret
-name: Halt
-description: Fires basic projectiles at ground targets. Requires steam to function.
+name: "Halt"
+description: "Fires basic projectiles at ground targets. Requires steam to function."
 size: 3
 health: 1320
 
@@ -21,6 +21,9 @@ ammoPerShot: 1
 ammoTypes: {
 	silver: {
 		type: BasicBulletType
+		frontColor: "ffffff"
+		backColor: "fefefe"
+		trailColor: "fefefe"
 		width: 12
 		height: 16
 		speed: 8
@@ -35,7 +38,6 @@ ammoTypes: {
 
 		trailWidth: 1.7
 		trailLength: 5
-		trailColor: f9c27aff
 		lightRadius: 7
 		lightOpacity: 0.2
 	}
@@ -43,8 +45,9 @@ ammoTypes: {
 		type: BasicBulletType
 		width: 13
 		height: 17
-		frontColor: FFEC76
-		backColor: CAB933
+		frontColor: "FFEC76"
+		backColor: "CAB933"
+		trailColor: "CAB933"
 		speed: 8
 		lifetime: 28
 		damage: 25
@@ -69,18 +72,20 @@ ammoTypes: {
 		}
 		trailWidth: 1.7
 		trailLength: 5
-		trailColor: CAB933
 		lightRadius: 9
 		lightOpacity: 0.5
 	}
 	titanium: {
 		type: BasicBulletType
+		frontColor: "8AA3F4"
+		backColor: "6974C4"
+		trailColor: "6974C4"
 		width: 12
 		height: 16
 		speed: 8
 		lifetime: 28
 		damage: 90
-		buildingDamageMultiplier: 0.7
+		buildingDamageMultiplier: 0.75
 		armorMultiplier: 0.8
 		ammoMultiplier: 2
 		pierce: true
@@ -89,7 +94,6 @@ ammoTypes: {
 
 		trailWidth: 1.7
 		trailLength: 5
-		trailColor: f9c27aff
 		lightRadius: 0
 	}
 }

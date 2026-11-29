@@ -1,6 +1,6 @@
 type: ItemTurret
 category: turret
-name: Dichrome
+name: "Dichrome"
 description: "Rapidly fires bullets at both terrestrial and aerial enemy units. Versatile."
 size: 2
 
@@ -26,7 +26,7 @@ ammoTypes: {
 		backColor: "3A8F64"
 		trailColor: "3A8F64"
 		width: 6
-		height: 10
+		height: 11
 		speed: 8
 		lifetime: 23
 		damage: 10
@@ -62,7 +62,7 @@ ammoTypes: {
 		backColor: "6974C4"
 		trailColor: "6974C4"
 		width: 6
-		height: 10
+		height: 11
 		speed: 8
 		lifetime: 23
 		damage: 12
@@ -99,7 +99,7 @@ ammoTypes: {
 		backColor: "C7C1D4"
 		trailColor: "C7C1D4"
 		width: 6
-		height: 10
+		height: 11
 		speed: 8
 		lifetime: 23
 		damage: 14
@@ -117,7 +117,7 @@ ammoTypes: {
 		backColor: "707594"
 		trailColor: "707594"
 		width: 6
-		height: 10
+		height: 11
 		speed: 8
 		lifetime: 27
 		damage: 12

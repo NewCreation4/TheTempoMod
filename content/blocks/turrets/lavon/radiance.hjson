@@ -1,7 +1,7 @@
 type: ItemTurret
 category: turret
-name: Radiance
-description: Fires bright electric burning metal bullets at enemy ground units.
+name: "Radiance"
+description: "Fires bright electric burning metal bullets at enemy ground units."
 size: 2
 
 reload: 30
@@ -16,6 +16,7 @@ coolant: {
 	allowLiquid: true
 	amount: 0.2
 }
+coolantMultiplier: 1
 
 drawer: {
 	type: DrawTurret
@@ -49,8 +50,9 @@ ammoTypes: {
 		width: 8
 		height: 10
 		sprite: large-orb
-		frontColor: FFFFFF
-		backColor: FFFFFF
+		frontColor: "FFFFFF"
+		backColor: "FFFFFF"
+		trailColor: "ffffff"
 		speed: 5
 		lifetime: 27
 		damage: 14
@@ -61,7 +63,6 @@ ammoTypes: {
 		trailWidth: 2
 		trailLength: 7
 		trailInterval: 3
-		trailColor: ffffff
 		trailEffect: disperseTrail
 		trailRotation: true
 		collidesAir: false
@@ -72,7 +73,7 @@ ammoTypes: {
 			damage: 5
 			lightningLength: 4
 			lightningLengthRand: 7
-			lightningColor: ffffff
+			lightningColor: "ffffff"
 			collidesAir: false
 			ammoMultiplier: 1
 			buildingDamageMultiplier: 0.25
@@ -86,7 +87,7 @@ ammoTypes: {
 				despawnEffect: none
 				status: shocked
 				hittable: false
-				lightColor: FFFFFF
+				lightColor: "FFFFFF"
 				collidesAir: false
 				buildingDamageMultiplier: 0.25
 				shieldDamageMultiplier: 0.2
@@ -98,8 +99,9 @@ ammoTypes: {
 		width: 8
 		height: 10
 		sprite: large-orb
-		frontColor: 99A8EB
-		backColor: 99A8EB
+		frontColor: "99A8EB"
+		backColor: "99A8EB"
+		trailColor: "99A8EB"
 		speed: 5
 		lifetime: 27
 		damage: 21
@@ -111,7 +113,6 @@ ammoTypes: {
 		trailWidth: 2
 		trailLength: 7
 		trailInterval: 3
-		trailColor: 99A8EB
 		trailEffect: disperseTrail
 		trailRotation: true
 		collidesAir: false
@@ -122,7 +123,7 @@ ammoTypes: {
 			damage: 7
 			lightningLength: 4
 			lightningLengthRand: 7
-			lightningColor: 99A8EB
+			lightningColor: "99A8EB"
 			collidesAir: false
 			ammoMultiplier: 1
 			buildingDamageMultiplier: 0.25
@@ -136,7 +137,7 @@ ammoTypes: {
 				despawnEffect: none
 				status: shocked
 				hittable: false
-				lightColor: FFFFFF
+				lightColor: "FFFFFF"
 				collidesAir: false
 				buildingDamageMultiplier: 0.25
 				shieldDamageMultiplier: 0.2

@@ -1,7 +1,7 @@
 type: ItemTurret
 category: turret
-name: Gold
-description: Rapidly fires burning molten sulphur bombs at ground targets.
+name: "Gold"
+description: "Rapidly fires burning molten sulphur bombs at ground targets."
 size: 3
 
 reload: 7
@@ -22,17 +22,17 @@ ammoTypes: {
 		type: ArtilleryBulletType
 		width: 10
 		height: 12
-		frontColor: FFEC76
-		backColor: CAB933
+		frontColor: "FFEC76"
+		backColor: "CAB933"
 		trailWidth: 2.5
 		trailLength: 9
-		trailColor: CAB933
+		trailColor: "CAB933"
 		trailEffect: none
 		shrinkY: 0.7
 		lifeScaleRandMin: 0.85
 		lifeScaleRandMax: 1.15
-		speed: 4
-		lifetime: 40
+		speed: 4.25
+		lifetime: 44
 		splashDamage: 12
 		splashDamageRadius: 24
 		scaledSplashDamage: true
@@ -42,6 +42,7 @@ ammoTypes: {
 		incendChance: 0.25
 		incendAmount: 1
 		despawnShake: 0.5
+		drag: 0.02
 	}
 }
 

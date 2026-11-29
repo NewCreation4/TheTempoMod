@@ -1,6 +1,6 @@
 type: ItemTurret
 category: turret
-name: Steam Test
+name: Mass
 description: Lobs a steam bomb over long distances, lifting some debris into the air.
 size: 3
 health: 1450
@@ -42,7 +42,7 @@ ammoTypes: {
 					lifetime: 20
 					sizeFrom: 1
 					sizeTo: 80
-					strokeFrom: 4
+					strokeFrom: 5
 					strokeTo: 0
 					interp: pow2Out
 					colorFrom: "FFFFFFFF"
@@ -53,8 +53,8 @@ ammoTypes: {
 					type: ParticleEffect
 					lifetime: 60
 					particles: 14
-					colorFrom: FFFFFFFF
-					colorTo: FFFFFF00
+					colorFrom: "FFFFFFFF"
+					colorTo: "FFFFFF00"
 					cone: 330
 					length: 45
 					baseLength: 5
@@ -70,8 +70,8 @@ ammoTypes: {
 					type: ParticleEffect
 					lifetime: 80
 					particles: 13
-					colorFrom: FFFFFFFF
-					colorTo: FFFFFF00
+					colorFrom: "FFFFFFFF"
+					colorTo: "FFFFFF00"
 					cone: 330
 					length: 55
 					baseLength: 5
@@ -104,8 +104,8 @@ ammoTypes: {
 				lifetime: 50
 				particles: 1
 				length: 5
-				colorFrom: FFFFFFFF
-				colorTo: FFFFFF00
+				colorFrom: "FFFFFFFF"
+				colorTo: "FFFFFF00"
 				sizeFrom: 1
 				sizeTo: 4
 				sizeInterp: pow2Out
@@ -132,8 +132,8 @@ ammoTypes: {
 						type: ParticleEffect
 						lifetime: 60
 						particles: 6
-						colorFrom: FFFFFFFF
-						colorTo: FFFFFF00
+						colorFrom: "FFFFFFFF"
+						colorTo: "FFFFFF00"
 						cone: 330
 						length: 10
 						baseLength: 5
