@@ -16,6 +16,5 @@ hasPower: false
 
 research: basic-duct-router
 requirements: [
-	beryllium/10
-	titanium/10
+	beryllium/20
 ]
