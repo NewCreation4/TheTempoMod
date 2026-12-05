@@ -1,19 +1,20 @@
 type: Unloader
-name: Armored Unloader
-description: Unloads items from most buildings.
+category: distribution
+name: "Armored Unloader"
+description: "Unloads items from most buildings."
 size: 1
 
 health: 95
 armor: 2
 
-category: distribution
-research: armored-container
-requirements: [
-	titanium/8
-	silicon/6
-]
 speed: 4
 solid: false
 underBullets: true
 regionRotated1: 1
 allowCoreUnload: true
+
+research: basic-duct
+requirements: [
+	beryllium/10
+	silicon/8
+]

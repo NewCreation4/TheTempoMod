@@ -71,7 +71,7 @@ drawer: {
 }
 
 researchCostMultiplier: 0.25
-research: efficient-oxidation-chamber
+research: water-electrolyzer
 requirements: [
 	beryllium/90
 	silicon/80

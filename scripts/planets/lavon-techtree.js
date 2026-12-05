@@ -5,10 +5,8 @@ const { lavon } = require("planets/lavon")
 
 lavon.techTree = TechTree.nodeRoot("Lavon", exponentiation, true, () => {
 	TechTree.nodeProduce(Items.beryllium, () => {
-		TechTree.nodeProduce(brucite, () => {})
-		TechTree.nodeProduce(Items.silicon, () => {})
 		TechTree.nodeProduce(Items.scrap, () => {})
-		TechTree.nodeProduce(Items.oxide, () => {})
+		TechTree.nodeProduce(brucite, () => {})
 
 		TechTree.nodeProduce(brookite, () => {
 			TechTree.nodeProduce(Items.titanium, () => {
@@ -25,9 +23,12 @@ lavon.techTree = TechTree.nodeRoot("Lavon", exponentiation, true, () => {
 				})
 			})
 		})
+		TechTree.nodeProduce(Items.oxide, () => {})
 
 		TechTree.nodeProduce(brine, () => {
-			TechTree.nodeProduce(magnesium, () => {})
+			TechTree.nodeProduce(magnesium, () => {
+				TechTree.nodeProduce(Items.silicon, () => {})
+			})
 			TechTree.nodeProduce(sulphur, () => {})
 			TechTree.nodeProduce(Liquids.water, () => {
 				TechTree.nodeProduce(Liquids.ozone, () => {})

@@ -1,9 +1,9 @@
 type: StorageBlock
 category: effect
-name: Armored Container
+name: "Armored Container"
 health: 300
 armor: 8
-description: Stores items and can be unloaded using an unloader.
+description: "Stores items of each type and can only be unloaded using an unloader. Expands storage when placed next to a core."
 details: USED TO supply nearby units with ammo.
 size: 2
 

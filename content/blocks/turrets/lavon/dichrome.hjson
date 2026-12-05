@@ -65,10 +65,10 @@ ammoTypes: {
 		height: 11
 		speed: 8
 		lifetime: 23
-		damage: 12
+		damage: 14
 		buildingDamageMultiplier: 0.5
 		ammoMultiplier: 5
-		armorMultiplier: 0.95
+		armorMultiplier: 0.9
 		trailWidth: 1.45
 		trailLength: 5
 		hitEffect: {
@@ -102,9 +102,9 @@ ammoTypes: {
 		height: 11
 		speed: 8
 		lifetime: 23
-		damage: 14
+		damage: 16
 		buildingDamageMultiplier: 0.5
-		armorMultiplier: 0.9
+		armorMultiplier: 0.8
 		ammoMultiplier: 5
 		trailWidth: 1.4
 		trailLength: 5
@@ -120,7 +120,7 @@ ammoTypes: {
 		height: 11
 		speed: 8
 		lifetime: 27
-		damage: 12
+		damage: 13
 		buildingDamageMultiplier: 0.5
 		rangeChange: 40
 		homingRange: 80

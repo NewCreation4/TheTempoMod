@@ -3,7 +3,7 @@ category: distribution
 name: Duct Overpass
 description: Transports items over big obstacles.
 size: 1
-health: 95
+health: 130
 
 itemCapacity: 10
 speed: 4
